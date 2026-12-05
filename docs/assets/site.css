@@ -143,25 +143,31 @@ h3 { font-size: 1.85rem; }
 .quiet-link { display: inline-block; margin-top: 0.95rem; font-size: 0.88rem; }
 .event {
   padding: clamp(1.35rem, 3.15vw, 2.6rem);
-  background: linear-gradient(145deg, #542d5d, #311438);
-  color: var(--white);
-  border: 1px solid #4d2655;
+  background: #f5ebe0;
+  color: var(--deep-plum);
+  border: 1px solid #bda6bc;
   box-shadow: 0.55rem 0.55rem 0 #e7dce7;
 }
 .event h2 {
-  color: #f3dfef;
+  color: var(--plum);
   font: 650 0.76rem/1.4 Inter, sans-serif;
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
+.event-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 42%;
+  align-items: center;
+  gap: 0.45rem;
+  margin-block: 0.65rem 1rem;
+}
+.event-illustration { display: block; width: 100%; height: auto; }
 .event-date {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 0.4ch;
-  margin-block: 0.8rem 1rem;
-  color: var(--white);
-  font: 400 clamp(2.75rem, 5.7vw, 5.25rem)/0.85 var(--serif);
+  font: 400 clamp(2.25rem, 4.4vw, 4.15rem)/0.95 var(--serif);
   letter-spacing: -0.025em;
 }
 .event-date span { font-size: 1.4em; }
@@ -170,7 +176,7 @@ h3 { font-size: 1.85rem; }
   flex-wrap: wrap;
   gap: 0.7rem 1.45rem;
   padding-top: 1rem;
-  border-top: 1px solid #b18db5;
+  border-top: 1px solid #bda6bc;
   font-size: 0.88rem;
   line-height: 1.5;
 }
@@ -266,7 +272,8 @@ h3 { font-size: 1.85rem; }
 .briefs article + article { border-top: 1px solid var(--rule); padding-top: 1.8rem; }
 .briefs article:last-child { padding-bottom: 0; }
 .briefs h2, .resource-list h2 { font-size: clamp(2.25rem, 4.3vw, 3.25rem); }
-.briefs .challenge-icon { margin-top: 0.08em; }
+.briefs .challenge-title { align-items: center; gap: 0.85rem; }
+.brief-illustration { display: block; flex: none; width: clamp(3.5rem, 6.5vw, 5rem); height: auto; }
 .briefs dl { margin: 1.1rem 0 0; }
 .briefs dt { color: var(--deep-plum); font-weight: 700; }
 .briefs dd { margin: 0 0 0.85rem; }
