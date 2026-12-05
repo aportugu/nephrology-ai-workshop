@@ -187,27 +187,24 @@ h3 { font-size: 1.85rem; }
 .cue { color: var(--muted); font-style: italic; }
 .phone-label { display: none; }
 
-.people { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 0.94fr); gap: clamp(1rem, 4vw, 3.2rem); align-items: start; }
+.people { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 0.94fr); gap: 1rem clamp(1rem, 4vw, 3.2rem); align-items: start; }
 .people h2 { margin-bottom: 0.8rem; }
 .people p { color: var(--muted); }
+.people .portrait-credit { grid-column: 1 / -1; margin: 0; font-size: 0.79rem; }
 .person-heading {
   display: flex;
   align-items: center;
   gap: 0.75rem;
   margin-bottom: 0.55rem;
 }
-.person-badge {
-  display: grid;
-  place-items: center;
+.person-portrait {
   flex: none;
   width: 3rem;
   height: 3rem;
   border: 1px solid var(--rule);
   border-radius: 50%;
   background: var(--lilac);
-  color: var(--plum);
-  font: 650 0.82rem/1 Inter, sans-serif;
-  letter-spacing: 0.045em;
+  object-fit: cover;
 }
 .bios {
   display: grid;
@@ -217,7 +214,6 @@ h3 { font-size: 1.85rem; }
 }
 .bios article { padding-top: 0.9rem; border-top: 1px solid var(--rule); }
 .judge { background: var(--lilac); padding: 1.35rem; border-top: 3px solid var(--plum); }
-.judge .person-badge { background: var(--white); }
 .discussion > div {
   color: var(--white);
   background: var(--plum);
