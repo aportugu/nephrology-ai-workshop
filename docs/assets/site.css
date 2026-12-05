@@ -167,7 +167,21 @@ h3 { font-size: 1.85rem; }
 .challenge-table thead { background: var(--lilac); color: var(--deep-plum); font-size: 0.85rem; }
 .challenge-table thead th { width: 50%; }
 .challenge-table tbody th { font-weight: 400; }
-.challenge-table tbody th a { display: inline-block; font: 400 1.8rem/1.05 var(--serif); }
+.challenge-title { display: flex; align-items: flex-start; gap: 0.65rem; }
+.challenge-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.3rem;
+  background: var(--lilac);
+}
+.challenge-icon img { display: block; }
+.challenge-table .challenge-title a {
+  align-self: center;
+  font: 400 1.8rem/1.05 var(--serif);
+}
 .challenge-table p { margin: 0.35rem 0 0; }
 .challenge-table td p:first-of-type { margin-top: 0; }
 .cue { color: var(--muted); font-style: italic; }
@@ -175,8 +189,26 @@ h3 { font-size: 1.85rem; }
 
 .people { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 0.94fr); gap: clamp(1rem, 4vw, 3.2rem); align-items: start; }
 .people h2 { margin-bottom: 0.8rem; }
-.people h3 { margin-bottom: 0.5rem; }
 .people p { color: var(--muted); }
+.person-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.55rem;
+}
+.person-badge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--lilac);
+  color: var(--plum);
+  font: 650 0.82rem/1 Inter, sans-serif;
+  letter-spacing: 0.045em;
+}
 .bios {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -185,6 +217,7 @@ h3 { font-size: 1.85rem; }
 }
 .bios article { padding-top: 0.9rem; border-top: 1px solid var(--rule); }
 .judge { background: var(--lilac); padding: 1.35rem; border-top: 3px solid var(--plum); }
+.judge .person-badge { background: var(--white); }
 .discussion > div {
   color: var(--white);
   background: var(--plum);
@@ -219,6 +252,7 @@ h3 { font-size: 1.85rem; }
 .briefs article + article { border-top: 1px solid var(--rule); padding-top: 1.8rem; }
 .briefs article:last-child { padding-bottom: 0; }
 .briefs h2, .resource-list h2 { font-size: clamp(2.25rem, 4.3vw, 3.25rem); }
+.briefs .challenge-icon { margin-top: 0.08em; }
 .briefs dl { margin: 1.1rem 0 0; }
 .briefs dt { color: var(--deep-plum); font-weight: 700; }
 .briefs dd { margin: 0 0 0.85rem; }
