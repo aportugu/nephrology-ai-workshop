@@ -1,4 +1,4 @@
-# UW Nephrology AI Workshop
+# Prompt Kitchen
 
 Public website and contestant materials for the University of Washington Nephrology faculty retreat, February 5, 2027.
 
