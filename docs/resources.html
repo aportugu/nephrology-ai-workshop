@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download the audience handout and contestant starter kit, find trial reports, and set up the NHANES notebook.">
+  <title>Resources | UW Nephrology AI Workshop</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="index.html">UW Nephrology <span>AI Workshop</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Workshop</a>
+<a href="challenges.html">Challenges</a>
+<a href="resources.html" aria-current="page">Resources</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+  <header class="page-header">
+    <h1>Workshop resources</h1>
+    <p class="lede">Download the audience handout or set up the contestant materials ahead of the live demos.</p>
+  </header>
+  <div class="downloads">
+    <section class="resource-panel" aria-labelledby="handout">
+      <h2 id="handout">Audience handout</h2>
+      <p>The session details, bios, and live demo guide on one page.</p>
+      <div class="actions">
+        <a class="button" href="downloads/audience-handout.pdf" download>Download PDF</a>
+        <a class="text-action" href="downloads/audience-handout.docx" download>Editable Word version</a>
+      </div>
+    </section>
+    <section class="resource-panel tinted" aria-labelledby="starter-kit">
+      <h2 id="starter-kit">Contestant starter kit</h2>
+      <p>Four challenge briefs, source links, the calculator starter and reference cases, and the NHANES notebook with CDC data and codebooks.</p>
+      <a class="button" href="downloads/contestant-starter-kit.zip" download>Download starter kit <span class="download-type">ZIP</span></a>
+    </section>
+  </div>
+  <div class="resource-list">
+    <section aria-labelledby="trial-reports">
+      <h2 id="trial-reports">Trial reports</h2>
+      <p>Save the reports before the workshop so you can consult them offline.</p>
+      <ul class="resource-links">
+        <li><a href="https://eprints.gla.ac.uk/223971/">DAPA-CKD primary report</a> <span>University of Glasgow</span></li>
+        <li><a href="https://ora.ox.ac.uk/objects/uuid:f91f9722-f207-4d97-aa64-58636b323acc">EMPA-KIDNEY primary report</a> <span>University of Oxford</span></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/33338413/">DAPA-CKD analysis by diabetes status</a> <span>PubMed</span></li>
+      </ul>
+    </section>
+    <section aria-labelledby="calculator">
+      <h2 id="calculator">Calculator starter</h2>
+      <p>Open the starter to see the form. To edit it, extract the ZIP and work in <code>03 eGFR Calculator/index.html</code> with the equation and reference cases beside it.</p>
+      <p class="resource-inline"><a href="starter/egfr/index.html">Open the eGFR starter</a><a href="https://www.kidney.org/ckd-epi-creatinine-equation-2021">National Kidney Foundation equation</a></p>
+    </section>
+    <section aria-labelledby="nhanes-data">
+      <h2 id="nhanes-data">NHANES notebook and data</h2>
+      <p>Extract the ZIP and open <code>04 NHANES/Starter.Rmd</code> in RStudio or another R Markdown editor. Keep the <code>data/</code> folder next to it. Install the packages before the workshop if needed, then run the setup and load chunks.</p>
+      <pre><code>install.packages(c("haven", "survey", "rmarkdown"))</code></pre>
+      <ul class="resource-links">
+        <li><a href="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm">Demographics</a> <span>DEMO_J</span></li>
+        <li><a href="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm">Diabetes questionnaire</a> <span>DIQ_J</span></li>
+        <li><a href="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALB_CR_J.htm">Urine albumin and creatinine</a> <span>ALB_CR_J</span></li>
+      </ul>
+    </section>
+  </div>
+</div>
+  </main>
+  <footer class="wrap footer">
+    <span>UW Nephrology AI Workshop</span>
+    <span>February 5, 2027</span>
+  </footer>
+</body>
+</html>

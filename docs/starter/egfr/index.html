@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adult eGFR calculator</title>
+  <style>
+    body { margin: 2rem auto; max-width: 36rem; padding: 0 1rem; font: 1rem/1.5 system-ui, sans-serif; }
+    form { display: grid; gap: 0.8rem; }
+    label { display: grid; gap: 0.25rem; }
+    input, select, button { font: inherit; padding: 0.4rem; }
+    button { justify-self: start; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Adult eGFR calculator</h1>
+    <p>2021 CKD-EPI creatinine equation. Workshop prototype for fictional cases.</p>
+    <form id="calculator" novalidate>
+      <label for="age">Age (years)
+        <input id="age" name="age" type="number" min="18" step="1" required>
+      </label>
+      <label for="sex">Sex input for the equation
+        <select id="sex" name="sex" required>
+          <option value="">Select a coefficient</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+        </select>
+      </label>
+      <label for="creatinine">Serum creatinine (mg/dL)
+        <input id="creatinine" name="creatinine" type="number" step="any" required>
+      </label>
+      <button type="submit">Calculate</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <p><output id="result" for="age sex creatinine" aria-live="polite"></output></p>
+  </main>
+  <script>
+    const calculator = document.querySelector("#calculator");
+
+    calculator.addEventListener("submit", (event) => {
+      event.preventDefault();
+      // Add input validation, the published equation, and result rendering here.
+    });
+  </script>
+</body>
+</html>
